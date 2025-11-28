@@ -1,0 +1,24 @@
+{
+  "name": "my-portoflio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "clsx": "^2.1.1",
+    "dayjs": "^1.11.19",
+    "gsap": "^3.13.0",
+    "immer": "^11.0.0",
+    "lucide-react": "^0.555.0",
+    "react-pdf": "^10.2.0",
+    "tailwindcss": "^4.1.17",
+    "zustand": "^5.0.8",
+    "vite": "^7.2.4"
+  }
+}
