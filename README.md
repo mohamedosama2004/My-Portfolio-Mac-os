@@ -1,16 +1,65 @@
-# React + Vite
+# macOS Portfolio – React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully interactive macOS-inspired developer portfolio built using React, Vite, TailwindCSS, Zustand, and GSAP.  
+This project re-imagines the personal portfolio experience by simulating a full desktop environment, complete with draggable windows, animations, app-like navigation, and a dynamic file-explorer system.
 
-Currently, two official plugins are available:
+Live Demo: https://my-portfolio-mac-os.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 📌 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🖥️ macOS-Inspired UI
+- Fully interactive desktop environment  
+- Draggable windows with open/close/minimize behavior  
+- Dynamic Dock with app shortcuts  
+- Smooth animations and transitions powered by GSAP  
 
-## Expanding the ESLint configuration
+### 📂 Finder (Projects Window)
+- Organized project folders  
+- Each folder includes description, GitHub link, live demo link, and images  
+- Custom file types (txt, img, url) with interactive preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🌐 Safari (Courses & Resources)
+- Displays all courses you studied  
+- Organized links and external references
+
+### 🖼️ Gallery
+- Dynamic grid layout gallery  
+- Supports image preview and custom animations  
+
+### 💬 Terminal (Skills)
+- macOS-styled terminal windows showing your skillset  
+- Clean, aesthetic UI with code-like styling
+
+### 📞 Contact App
+- Displays all social/contact links  
+- Clean layout for fast access
+
+---
+
+## 🛠️ Tech Stack
+
+### Core Technologies
+- **React**  
+- **Vite**  
+- **JavaScript (ES2023)**  
+- **TailwindCSS**
+
+### State Management
+- **Zustand**
+
+### Animations
+- **GSAP**
+
+### UI & Utilities
+- **React-PDF** – For rendering PDF files  
+- **React Tooltip** – For tooltips and hints  
+- **Lucide Icons** – Clean and modern icons  
+- **clsx** – Conditional Tailwind classes  
+- **dayjs** – Time display in the Navbar
+
+---
+
+## 📁 Project Structure
+
