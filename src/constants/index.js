@@ -146,7 +146,7 @@ const socials = [
     bg: "#00498dff",
     link: "https://web.facebook.com/mohamed.osama.960566/",
   },
-  
+
   {
     id: 3,
     text: "LinkedIn",
@@ -530,6 +530,56 @@ const WORK_LOCATION = {
           kind: "file",
           fileType: "url",
           href: "https://github.com/mohamedosama2004/Yummy-",
+          position: "top-42 right-20",
+        },
+      ],
+    },
+
+    // ▶ Project 7
+    {
+      id: 11,
+      name: "Login-register",
+      icon: "/images/folder.png",
+      kind: "folder",
+      position: "top-80 left-40",
+      windowPosition: "top-[30vh] right-7",
+      children: [
+        {
+          id: 1,
+          name: "Login.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-5 left-10",
+          description: [
+            "Small login and register page that runs in the local storage.",
+          ],
+        },
+        {
+          id: 2,
+          name: "Log-in-and-register-Page.com",
+          icon: "/images/safari.png",
+          kind: "file",
+          fileType: "url",
+          href: "https://mohamedosama2004.github.io/Log-in-and-register-Page/",
+          position: "top-10 right-20",
+        },
+        {
+          id: 4,
+          name: "Log-in-and-register-Page.png",
+          icon: "/images/image.png",
+          kind: "file",
+          fileType: "img",
+          position: "top-52 right-80",
+          imageUrl: "/images/project-7.png",
+        },
+        {
+          id: 5,
+          name: "Log-in-and-register-Page.github",
+          icon: "/images/github.png",
+          kind: "file",
+          fileType: "url",
+          href: "https://github.com/mohamedosama2004/Log-in-and-register-Page",
           position: "top-42 right-20",
         },
       ],
