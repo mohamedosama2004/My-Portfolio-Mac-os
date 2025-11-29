@@ -61,12 +61,3 @@ Live Demo: https://my-portfolio-mac-os.vercel.app/
 
 ---
 
-## 📁 Project Structure
-src/
-├── components/ # Shared UI components (Navbar, Dock, Windows, etc.)
-├── windows/ # All app/windows (Finder, Safari, Gallery, Terminal…)
-├── store/ # Zustand global store
-├── hoc/ # WindowWrapper HOC
-├── constants/ # Static data (projects, icons, links…)
-├── assets/ # Images, PDFs, icons
-└── App.jsx # Main app entry with macOS desktop layout
