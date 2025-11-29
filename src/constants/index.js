@@ -541,8 +541,8 @@ const WORK_LOCATION = {
       name: "Login-register",
       icon: "/images/folder.png",
       kind: "folder",
-      position: "top-80 left-40",
-      windowPosition: "top-[30vh] right-7",
+      position: "top-90 right-40",
+      windowPosition: "top-[50vh] right-7",
       children: [
         {
           id: 1,
